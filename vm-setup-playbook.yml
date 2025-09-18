@@ -1,0 +1,6 @@
+---
+- name: Run local playbook
+  hosts: local
+  connection: local
+  roles:
+    - print
